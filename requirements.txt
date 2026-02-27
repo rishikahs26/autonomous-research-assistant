@@ -1,0 +1,8 @@
+streamlit
+openai
+requests
+python-dotenv
+faiss-cpu
+pypdf
+numpy
+python-pptx
